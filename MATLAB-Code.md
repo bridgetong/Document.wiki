@@ -2,6 +2,12 @@
 预达到效果如下图所示：
 ![Signal analysis](https://github.com/bridgetong/Document/blob/main/image/Signal%20analysis.png)
 
+
+
+
+## 2. 用MATLAB对杆系结构进行有限元分析。
+[杆系结构的MATLAB有限元分析](https://stumail-my.sharepoint.cn/:b:/g/personal/19tgpu_stu_edu_cn/ES8RJ6a_P45GlhIHeq5qsugBRGK32HtCInoAZHAnnFCKxw?e=qvsXop)
+
 代码如下：
 ```Matlab
 1、EXCEL表格输入结构信息
