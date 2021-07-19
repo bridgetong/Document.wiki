@@ -3,7 +3,7 @@
 ![Signal analysis](https://github.com/bridgetong/Document/blob/main/image/Signal%20analysis.png)
 
 代码如下：
-```
+```matlab
 1、EXCEL表格输入结构信息
 计算之前在同目录文件下的名为“imform_list.xls”的EXCEL表格中写入结构相关信息，
 工作表中有四个工作簿，分别为node、element、force、constaint。
