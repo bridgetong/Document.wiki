@@ -1,1 +1,1 @@
-_coperight by bridgetong_
+_Coperight by bridgetong_
